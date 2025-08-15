@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajes para Padres Solteros</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Viajes single</a>
+            <ul>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#sobre-nosotros">Sobre Nosotros</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>La Aventura de tu vida, junto a tu hijo.</h1>
+            <p>Descubre destinos increíbles y conoce a otros padres solteros.</p>
+            <a href="#destinos" class="cta-button">Ver Viajes</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="destinos">
+            <h2>Destinos Populares</h2>
+
+            <!-- Filter Buttons -->
+            <div id="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="playa">Playa</button>
+                <button class="filter-btn" data-filter="aventura">Aventura</button>
+                <button class="filter-btn" data-filter="ciudad">Ciudad</button>
+            </div>
+
+            <!-- Filterable Gallery -->
+            <div class="gallery-placeholder">
+                <div class="trip-card" data-category="playa">
+                    <img src="https://via.placeholder.com/300x200.png?text=Riviera+Maya" alt="Riviera Maya">
+                    <h3>Riviera Maya, México</h3>
+                    <p>Una semana de sol, playa y diversión para ti y tus hijos.</p>
+                </div>
+                <div class="trip-card" data-category="ciudad">
+                    <img src="https://via.placeholder.com/300x200.png?text=Disneyland+Paris" alt="Disneyland Paris">
+                    <h3>Disneyland, Paris</h3>
+                    <p>Vive la magia de Disney en un viaje inolvidable en la ciudad de las luces.</p>
+                </div>
+                <div class="trip-card" data-category="aventura">
+                    <img src="https://via.placeholder.com/300x200.png?text=Costa+Rica" alt="Costa Rica">
+                    <h3>Aventura en Costa Rica</h3>
+                    <p>Naturaleza, tirolinas y volcanes. ¡Pura vida!</p>
+                </div>
+                <div class="trip-card" data-category="playa">
+                    <img src="https://via.placeholder.com/300x200.png?text=Canarias" alt="Canarias">
+                    <h3>Islas Canarias, España</h3>
+                    <p>Descubre las islas afortunadas con un clima perfecto todo el año.</p>
+                </div>
+                <div class="trip-card" data-category="aventura">
+                    <img src="https://via.placeholder.com/300x200.png?text=Pirineos" alt="Pirineos">
+                    <h3>Ruta por los Pirineos</h3>
+                    <p>Senderismo, rafting y paisajes de montaña espectaculares.</p>
+                </div>
+                <div class="trip-card" data-category="ciudad">
+                    <img src="https://via.placeholder.com/300x200.png?text=Roma" alt="Roma">
+                    <h3>Roma y sus gladiadores</h3>
+                    <p>Un viaje en el tiempo para descubrir la historia del Imperio Romano.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-nosotros">
+            <h2>Quienes Somos</h2>
+            <p>Somos una agencia de viajes especializada en crear experiencias únicas para padres y madres solteros y sus hijos. Creemos que viajar es la mejor forma de crear lazos y recuerdos para toda la vida.</p>
+        </section>
+
+        <section id="testimonios">
+            <h2>Lo que dicen nuestros viajeros</h2>
+            <div class="testimonial-placeholder">
+                <div class="testimonial">
+                    <p>"¡El mejor viaje de mi vida! Mi hija y yo lo pasamos genial y conocimos a gente maravillosa."</p>
+                    <cite>- Laura G.</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Todo perfectamente organizado. Repetiré sin duda el año que viene."</p>
+                    <cite>- Marcos P.</cite>
+                </div>
+            </div>
+        </section>
+
+        <section id="precios">
+            <h2>Calcula tu viaje</h2>
+            <!-- Placeholder for travel quote calculator -->
+            <div class="calculator-placeholder">
+                <p>Próximamente: Una calculadora para obtener un presupuesto de tu viaje al instante.</p>
+            </div>
+        </section>
+
+        <section id="blog">
+            <h2>Nuestro Blog</h2>
+            <div class="blog-placeholder">
+                <div class="post-card">
+                    <h3>Consejos para viajar solo con niños</h3>
+                    <p>Descubre nuestros trucos para que tu viaje sea un éxito...</p>
+                    <a href="#">Leer más</a>
+                </div>
+                <div class="post-card">
+                    <h3>Los 5 mejores destinos para 2025</h3>
+                    <p>¿Aún no sabes a dónde ir? Te damos algunas ideas...</p>
+                    <a href="#">Leer más</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <!-- Contact Form -->
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+                <p id="form-message" class="form-message"></p>
+            </form>
+            <!-- Map -->
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Viajes Single. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
